@@ -28,3 +28,7 @@ Thumbs.db
 # Logs
 *.log
 file_list.txt
+
+# json
+*.json
+config.json

@@ -56,7 +56,7 @@ class TelegramFileScraperApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Telegram Bot File Scraper")
-        self.root.geometry("1150x720")
+        self.root.geometry("1150x900")
 
         self.config = {}
 
